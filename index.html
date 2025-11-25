@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>최용 (Yong Choi) - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <div class="container nav-content">
+            <a href="#" class="logo" onclick="navigateTo('home')">
+                <span>최용</span> Portfolio
+            </a>
+            <div class="nav-links">
+                <a class="nav-link active" onclick="navigateTo('home')">About</a>
+                <a class="nav-link" onclick="navigateTo('works')">Works</a>
+                <a class="nav-link" onclick="navigateTo('books')">Books</a>
+                <a class="nav-link" onclick="navigateTo('contact')">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Home / About Section -->
+        <section id="home" class="section active">
+            <div class="hero">
+                <h1 class="hero-title">
+                    Technical Writer<br>
+                    & <span class="highlight">Translator</span>
+                </h1>
+                <p class="hero-subtitle">
+                    소프트웨어, AI, 드론/로봇 분야 전문
+                </p>
+                <div class="accent-line"></div>
+            </div>
+
+            <div class="cards-grid">
+                <!-- Expertise Card -->
+                <div class="card">
+                    <span class="card-label">EXPERTISE</span>
+                    <h3 class="card-title">전문 분야</h3>
+                    <ul class="card-list">
+                        <li>소프트웨어 개발</li>
+                        <li>인공지능 / 머신러닝</li>
+                        <li>드론 기술</li>
+                        <li>로보틱스</li>
+                    </ul>
+                    <div class="card-footer-icon">📚</div>
+                </div>
+
+                <!-- Writing Card -->
+                <div class="card">
+                    <span class="card-label">WRITING</span>
+                    <h3 class="card-title">집필 실적</h3>
+                    <div class="stat-number">15+</div>
+                    <p class="stat-desc">기술 서적 출간</p>
+                    <p class="card-content">IT 전문 도서 집필 및<br>기술 문서 작성</p>
+                    <div class="card-footer-icon">✍️</div>
+                </div>
+
+                <!-- Translation Card -->
+                <div class="card">
+                    <span class="card-label">TRANSLATION</span>
+                    <h3 class="card-title">번역 경력</h3>
+                    <div class="stat-number">30+</div>
+                    <p class="stat-desc">프로젝트 완료</p>
+                    <p class="card-content">영한/한영 기술 번역 및<br>전문 교정 서비스</p>
+                    <div class="card-footer-icon">🌐</div>
+                </div>
+            </div>
+
+            <!-- Detailed Profile -->
+            <div style="margin-top: 80px;">
+                <h2 class="section-title">Summary</h2>
+                <p id="profile-summary"
+                    style="white-space: pre-line; color: var(--text-dark); font-size: 16px; line-height: 1.8;"></p>
+            </div>
+
+            <div style="margin-top: 60px;">
+                <h2 class="section-title">Education</h2>
+                <div id="education-list"></div>
+            </div>
+        </section>
+
+        <!-- Works Section -->
+        <section id="works" class="section">
+            <h2 class="section-title">Projects</h2>
+            <div id="projects-list"></div>
+
+            <h2 class="section-title" style="margin-top: 60px;">Experience</h2>
+            <div id="experience-list"></div>
+        </section>
+
+        <!-- Books Section -->
+        <section id="books" class="section">
+            <h2 class="section-title">Authored Books</h2>
+            <div id="authored-list" class="cards-grid" style="grid-template-columns: 1fr;"></div>
+
+            <h2 class="section-title" style="margin-top: 60px;">Translations</h2>
+            <div id="translated-list" class="cards-grid" style="grid-template-columns: 1fr;"></div>
+
+            <h2 class="section-title" style="margin-top: 60px;">Technical Review</h2>
+            <div id="reviewed-list" class="cards-grid" style="grid-template-columns: 1fr;"></div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <h2 class="section-title">Contact Me</h2>
+            <div class="contact-grid">
+                <a href="mailto:ychoi_kr@naver.com" class="contact-item">
+                    <span class="contact-icon">📧</span>
+                    <div>
+                        <div class="detail-title">Email</div>
+                        <div class="detail-desc">ychoi_kr@naver.com</div>
+                    </div>
+                </a>
+                <a href="https://ychoi.kr/" target="_blank" class="contact-item">
+                    <span class="contact-icon">🏠</span>
+                    <div>
+                        <div class="detail-title">Homepage</div>
+                        <div class="detail-desc">ychoi.kr</div>
+                    </div>
+                </a>
+                <a href="https://www.linkedin.com/in/ychoi-kr/" target="_blank" class="contact-item">
+                    <span class="contact-icon">💼</span>
+                    <div>
+                        <div class="detail-title">LinkedIn</div>
+                        <div class="detail-desc">ychoi-kr</div>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
